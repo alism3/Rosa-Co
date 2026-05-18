@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Rosa & Co. | Menu</title>
+
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR  -->
+    <nav class="navbar navbar-expand-lg" id="mainNavbar">
+    <div class="container">
+        <!-- LOGO AREA -->
+        <a class="navbar-brand" href="index.html">
+        <img src="images/logo.svg" alt="Rosa & Co" height="55">
+        </a>
+        <!-- HAMBURGER BUTTON (mobile) -->
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <!-- NAV LINKS -->
+        <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+            <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="booking.html">Book Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        </div>
+    </div>
+    </nav>
+
+    <!-- MENU HERO STRIP -->
+    <section id="menuHero" class="py-5 text-center">
+        <div class="container">
+            <p class="section-label">What we offer</p>
+            <h1 class="section-title">Our Menu</h1>
+            <p class="menu-intro">Every creation is handcrafted to order. 
+            Browse our offerings and get in touch to begin your journey 
+            with Rosa & Co.</p>
+        </div>
+    </section>
+
+    <!-- FILTER BUTTONS -->
+    <section id="menuFilter" class="pb-3">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 d-flex justify-content-center gap-3 
+                            flex-wrap">
+                    <button class="btn btn-filter active" 
+                            data-filter="all">All</button>
+                    <button class="btn btn-filter" 
+                            data-filter="cakes">Cakes</button>
+                    <button class="btn btn-filter" 
+                            data-filter="pastries">Pastries</button>
+                    <button class="btn btn-filter" 
+                            data-filter="appetizers">Appetizers</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU CARDS -->
+    <section id="menuCards" class="py-5">
+        <div class="container">
+            <div class="row gy-4 justify-content-center" id="menuGrid">
+
+                <!-- CAKE 1 -->
+                <div class="col-12 col-sm-6 col-md-4 menu-item" 
+                    data-category="cakes">
+                    <div class="creation-card h-100">
+                        <div class="creation-img-wrapper">
+                            <img src="images/wedding.jpg" 
+                                alt="Wedding Cake"
+                                class="creation-img">
+                        </div>
+                        <div class="creation-body">
+                            <p class="creation-label">Cakes</p>
+                            <h3 class="creation-title">Wedding Cake</h3>
+                            <p class="creation-desc">A stunning layered cake 
+                            adorned with fresh flowers and white chocolate 
+                            drip. Tailored on you, for your most special day.</p>
+                            <p class="price">Starting from $100</p>
+                        </div>
+                        
+                    </div>
+                </div>
+
+                <!-- CAKE 2 -->
+                <div class="col-12 col-sm-6 col-md-4 menu-item" 
+                    data-category="cakes">
+                    <div class="creation-card h-100">
+                        <div class="creation-img-wrapper">
+                            <img src="images/birthday.jpg" 
+                                alt="Rustic Naked Cake"
+                                class="creation-img">
+                        </div>
+                        <div class="creation-body">
+                            <p class="creation-label">Cakes</p>
+                            <h3 class="creation-title">Rustic Naked Cake</h3>
+                            <p class="creation-desc">Warm layers of sponge 
+                            with light cream and seasonal botanicals. 
+                            Perfect any celebrations.</p>
+                            <p class="price">Starting from $30</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PASTRY 1 -->
+                <div class="col-12 col-sm-6 col-md-4 menu-item" 
+                    data-category="pastries">
+                    <div class="creation-card h-100">
+                        <div class="creation-img-wrapper">
+                            <img src="images/lemon.jpg" 
+                                alt="Lemon Cupcakes"
+                                class="creation-img">
+                        </div>
+                        <div class="creation-body">
+                            <p class="creation-label">Pastries</p>
+                            <h3 class="creation-title">Lemon Cupcakes</h3>
+                            <p class="creation-desc">Handpiped buttercream 
+                            blooms on a soft lemon base. Available in 
+                            custom colours for your event.</p>
+                            <p class="price">Starting from $20</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PASTRY 2 -->
+                <div class="col-12 col-sm-6 col-md-4 menu-item" 
+                    data-category="pastries">
+                    <div class="creation-card h-100">
+                        <div class="creation-img-wrapper">
+                            <img src="images/velvet.jpg" 
+                                alt="Italian Cannoli"
+                                class="creation-img">
+                        </div>
+                        <div class="creation-body">
+                            <p class="creation-label">Pastries</p>
+                            <h3 class="creation-title">Red Velvet Muffin</h3>
+                            <p class="creation-desc">Born from an old Southern recipe, reborn in our kitchen. A blush-red crumb kissed with cocoa, finished with silky cream cheese — amore at first bite.</p>
+                            <p class="price">Starting from $20</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- APPETIZER 1 -->
+                <div class="col-12 col-sm-6 col-md-4 menu-item" 
+                    data-category="appetizers">
+                    <div class="creation-card h-100">
+                        <div class="creation-img-wrapper">
+                            <img src="images/bruschetta.jpg" 
+                                alt="Italian Bruschetta"
+                                class="creation-img">
+                        </div>
+                        <div class="creation-body">
+                            <p class="creation-label">Appetizers</p>
+                            <h3 class="creation-title">Italian Bruschetta</h3>
+                            <p class="creation-desc">Toasted sourdough with 
+                            fresh tomato, basil and olive. A timeless 
+                            Italian classic for any gathering.</p>
+                            <p class="price">Starting from $35</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- APPETIZER 2 -->
+                <div class="col-12 col-sm-6 col-md-4 menu-item" 
+                    data-category="appetizers">
+                    <div class="creation-card h-100">
+                        <div class="creation-img-wrapper">
+                            <img src="images/antipasti.jpg" 
+                                alt="Antipasti Platter"
+                                class="creation-img">
+                        </div>
+                        <div class="creation-body">
+                            <p class="creation-label">Appetizers</p>
+                            <h3 class="creation-title">Antipasti Platter</h3>
+                            <p class="creation-desc">Seasonal cured meats, 
+                            marinated vegetables and artisan bread. 
+                            Designed to impress at any event.</p>
+                            <p class="price">Starting from $50</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+<!-- CATERING CTA STRIP -->
+<section id="cateringStrip" class="py-5 text-center">
+    <div class="container">
+        <p class="section-label">Events & Celebrations</p>
+        <h2 class="section-title">We also do Catering</h2>
+        <p class="catering-desc">From intimate gatherings to grand 
+        celebrations — Rosa & Co. brings artisan food and warmth 
+        to every table.</p>
+        <a href="booking.html" class="btn btn-hero mt-3">
+            Book Your Event
+        </a>
+    </div>
+</section>
+
+    <!-- FOOTER -->
+    <footer id="mainFooter">
+    <div class="container">
+        <div class="row gy-4 align-items-center">
+        <!-- COLUMN 1: Explore -->
+        <div class="col-12 col-md-4">
+            <h6 class="footer-heading">Explore</h6>
+            <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="booking.html">Book Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- COLUMN 2: Get in Touch -->
+        <div class="col-12 col-md-4">
+            <h6 class="footer-heading">Get in Touch</h6>
+            <p class="footer-contact">
+            <i class="bi bi-envelope"></i> hello@rosaandco.com<br>
+            <i class="bi bi-telephone"></i> +61 400 000 000<br>
+            <i class="bi bi-geo-alt"></i> Perth, WA
+            </p>
+            <div class="footer-socials">
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-pinterest"></i></a>
+            </div>
+        </div>
+
+        <!-- COLUMN 3: Complete Logo -->
+        <div class="col-12 col-md-4 text-md-end">
+            <a class="navbar-brand" href="index.html">
+            <img src="images/logo_big.svg" alt="Rosa & Co" class="footer-logo">
+            </a>
+        </div>
+
+
+        <!-- COPYRIGHT BAR -->
+        <div class="footer-bottom">
+        <p>&copy; 2026 Rosa & Co. All rights reserved.</p>
+        </div>
+    </div>
+    </footer>
+
+
+    <!-- Bootstrap 5.3 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Your custom JS -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>

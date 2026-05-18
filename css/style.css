@@ -1,0 +1,592 @@
+/* ========================
+   GOOGLE FONTS IMPORT
+======================== */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@400;500&display=swap');
+
+/* ========================
+   ROOT VARIABLES (Brand Colours & Fonts)
+======================== */
+:root {
+    --panna:      #FAF6F1;
+    --crema:      #F5DFC8;
+    --peonia:     #E8B4C8;
+    --terracotta: #C08060;
+    --cannella:   #6B4035;
+    --espresso:   #2C1A10;
+
+    --font-heading: 'Cormorant Garamond', serif;
+    --font-body:    'Jost', sans-serif;
+}
+
+/* ========================
+   GLOBAL BASE STYLES
+======================== */
+body {
+    background-color: var(--panna);
+    font-family: var(--font-body);
+    color: var(--cannella);
+}
+
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    color: var(--espresso);
+}
+
+/* ========================
+   NAVBAR
+======================== */
+#mainNavbar {
+    background-color: var(--peonia);
+    padding: 0.5rem;
+    border-bottom: 2px solid var(--crema);
+}
+
+#mainNavbar .nav-link {
+    font-family: var(--font-body);
+    color: var(--espresso);
+    font-size: 0.85rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin: 0 0.5rem;
+    transition: color 0.3s ease;
+}
+
+#mainNavbar .nav-link:hover,
+#mainNavbar .nav-link.active {
+    color: var(--panna);
+}
+
+#mainNavbar .navbar-toggler {
+    border-color: var(--espresso);
+}
+
+#mainNavbar .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%232C1A10' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+@media (max-width: 576px) {
+  .navbar-brand img {
+    height: 45px !important;
+  }
+}
+/* ========================
+   FOOTER
+======================== */
+#mainFooter {
+    background-color: var(--peonia);
+    color: var(--cannella);
+    padding: 3rem 0 1rem;
+    margin-top: 0;
+}
+
+.footer-brand {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    color: var(--espresso);
+}
+
+.footer-heading {
+    font-family: var(--font-body);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 0.90rem;
+    color: var(--espresso);
+    margin-bottom: 1rem;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links a {
+    color: var(--cannella);
+    text-decoration: none; 
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--panna);
+
+}
+
+.footer-contact {
+    font-size: 0.85rem;
+    color: var(--espresso);
+    line-height: 2;
+}
+
+.footer-contact i {
+    color: var(--cannella);
+    margin-right: 0.4rem;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.footer-socials a {
+    color: var(--cannella);
+    font-size: 1.3rem;
+    transition: color 0.3s ease;
+}
+.footer-socials a:hover {
+    color: var(--panna);
+}
+
+.footer-bottom {
+    border-top: 1px solid var(--cannella);
+    margin-top: 2rem;
+    padding-top: 1rem;
+    text-align: center;
+    font-size: 0.75rem;
+    color: var(--cannella);
+}
+
+.footer-logo {
+    height: 120px;      
+    max-width: 100%;
+}
+
+/* Small logo for mobile */
+@media (max-width: 576px) {
+    .footer-logo {
+        height: 75px;   
+    }
+}
+
+/* ========================
+   HOME PAGE — HERO
+======================== */
+#hero {
+    background-image: url('../images/hero_cake.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 75vh;
+    position: relative;
+    border-bottom: 2px solid var(--crema);
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(161, 132, 159, 0.35);
+}
+
+.hero-content {
+    position: relative;
+    padding-left: 2rem;
+    max-width: 580px;
+    padding-top: 6rem;
+
+}
+
+.hero-subline {
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--cannella);
+    margin-bottom: 1rem;
+}
+
+.hero-title {
+    font-family: var(--font-heading);
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 300;
+    color: var(--espresso);
+}
+
+.hero-title em {
+    color: var(--panna);
+    font-style: italic;
+}
+
+.btn-hero {
+    background-color: var(--terracotta);
+    color: var(--panna);
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    padding: 0.9rem 2rem;
+    border-radius: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.btn-hero:hover {
+    background-color: var(--cannella);
+    color: var(--panna);
+}
+
+.hero-content {
+    position: relative;
+    padding-left: 1rem;
+    max-width: 580px;
+    padding-top: 3rem;
+}
+@media (min-width: 768px) {
+    .hero-content {
+        padding-left: 2rem;
+        padding-top: 6rem;
+    }
+}
+
+/* ========================
+   CREATIONS SECTION
+======================== */
+#creations {
+    background-color: var(--panna);
+}
+
+.section-label {
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--terracotta);
+    margin-bottom: 0.5rem;
+}
+
+.section-title {
+    font-family: var(--font-heading);
+    font-size: 3.5rem;
+    font-weight: 300;
+    color: var(--espresso);
+    font-style: italic;
+}
+
+.creation-card {
+    background-color: var(--crema);
+    height: 100%;
+    transition: transform 0.3s ease;
+}
+
+.creation-card:hover {
+    transform: translateY(-6px);
+}
+
+
+.creation-body {
+    padding: 1.5rem;
+}
+
+.creation-label {
+    font-family: var(--font-body);
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--terracotta);
+    margin-bottom: 0.3rem;
+}
+
+.creation-title {
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    color: var(--espresso);
+    margin-bottom: 0.5rem;
+}
+
+.creation-desc {
+    font-size: 0.85rem;
+    color: var(--cannella);
+    line-height: 1.7;
+    margin-bottom: 1rem;
+}
+
+.creation-link {
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--terracotta);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.creation-link:hover {
+    color: var(--cannella);
+}
+
+
+/* ========================
+   CREATIONS SECTION
+======================== */
+
+.section-label {
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--terracotta);
+    margin-bottom: 0.5rem;
+}
+
+.section-title {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    font-weight: 300;
+    color: var(--espresso);
+    font-style: italic;
+}
+
+.creation-card {
+    background-color: var(--crema);
+    height: 100%;
+    transition: transform 0.3s ease;
+}
+
+.creation-card:hover {
+    transform: translateY(-6px);
+}
+
+.creation-img-wrapper {
+    aspect-ratio: 1/1; 
+    overflow: hidden;
+    width: 100%;
+    position: relative;
+}
+
+.creation-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+/* ========================
+   GALLERY PAGE
+======================== */
+#galleryHero {
+    background-color: var(--crema);
+}
+
+.masonry-grid {
+    column-count: 3;
+    column-gap: 1rem;
+}
+
+.masonry-item {
+    break-inside: avoid;
+    margin-bottom: 1rem;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.gallery-img {
+    width: 100%;
+    display: block;
+    transition: transform 0.4s ease, opacity 0.3s ease;
+}
+
+.masonry-item:hover .gallery-img {
+    transform: scale(1.03);
+    opacity: 0.85;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .masonry-grid {
+        column-count: 2;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .masonry-grid {
+        column-count: 1;
+    }
+}
+
+/* ========================
+   LIGHTBOX
+======================== */
+.lightbox-overlay {
+    display: none;
+    position: fixed;
+    top: 0;              /* Add this */
+    left: 0;             /* Add this */
+    width: 100vw;        /* Add this */
+    height: 100vh;       /* Add this */
+    z-index: 20000;
+    background-color: rgba(44, 26, 16, 0.95);
+    justify-content: center;
+    align-items: center;
+}
+.lightbox-overlay.active {
+    display: flex;
+}
+
+.lightbox-content {
+    max-width: 90vw;
+    max-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 21000;
+}
+
+#lightboxImg {
+    max-width: 100%;
+    max-height: 85vh;
+    object-fit: contain;
+    display: block;
+    z-index: 22000;
+    background: #fff; 
+}
+
+.lightbox-close {
+    position: fixed;
+    top: 1.5rem;
+    right: 1.5rem;
+    background: none;
+    border: none;
+    color: var(--crema);
+    font-size: 1.8rem;
+    cursor: pointer;
+    transition: color 0.3s ease;
+    z-index: 10000;
+}
+
+
+.lightbox-close:hover {
+    color: var(--peonia);
+}
+
+.lightbox-prev,
+.lightbox-next {
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: var(--crema);
+    font-size: 2rem;
+    cursor: pointer;
+    transition: color 0.3s ease;
+    z-index: 10000;
+    padding: 1rem;
+}
+
+.lightbox-prev { left: 1rem; }
+.lightbox-next { right: 1rem; }
+
+.lightbox-prev:hover,
+.lightbox-next:hover {
+    color: var(--peonia);
+}
+
+/* ========================
+   BOOKING PAGE
+======================== */
+#bookingHero {
+    background-color: var(--crema);
+}
+
+#bookingForm {
+    background-color: var(--panna);
+}
+
+.booking-label {
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.booking-input {
+    border: 1px solid var(--crema);
+    background-color: white;
+    padding: 0.75rem 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.booking-input:focus {
+    border-color: var(--terracotta);
+    box-shadow: 0 0 0 0.2rem rgba(192, 128, 96, 0.15);
+}
+
+.booking-input.error {
+    border-color: #c0392b;
+}
+
+.booking-input.error {
+    border-color: #c0392b;
+}
+
+.booking-error {
+    display: none;
+    font-size: 0.78rem;
+    color: #c0392b;
+    margin-top: 0.4rem;
+    font-family: var(--font-body);
+}
+
+.booking-error.visible {
+    display: block;
+}
+
+.booking-success {
+    display: none;
+    text-align: center;
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background-color: var(--crema);
+    color: var(--espresso);
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    font-style: italic;
+}
+
+.booking-success.visible {
+    display: block;
+}
+
+.booking-success i {
+    color: var(--terracotta);
+    margin-right: 0.5rem;
+}
+
+/* ========================
+   CONTACT PAGE
+======================== */
+#contactHero {
+    background-color: var(--crema);
+}
+
+.contact-title {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-style: italic;
+    color: var(--espresso);
+    margin-bottom: 1rem;
+}
+
+.contact-text {
+    font-size: 0.9rem;
+    color: var(--cannella);
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+}
+
+.contact-detail {
+    font-size: 0.9rem;
+    color: var(--cannella);
+    margin-bottom: 0.5rem;
+}
+
+.contact-detail i {
+    color: var(--terracotta);
+    margin-right: 0.5rem;
+}

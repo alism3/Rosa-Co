@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Rosa & Co. | Book Us</title>
+
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR  -->
+    <nav class="navbar navbar-expand-lg" id="mainNavbar">
+    <div class="container">
+        <!-- LOGO AREA -->
+        <a class="navbar-brand" href="index.html">
+        <img src="images/logo.svg" alt="Rosa & Co" height="55">
+        </a>
+        <!-- HAMBURGER BUTTON (mobile) -->
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <!-- NAV LINKS -->
+        <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+            <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="booking.html">Book Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        </div>
+    </div>
+    </nav>
+
+
+        <!-- PAGE CONTENT -->
+
+        <!-- BOOKING HERO -->
+        <section id="bookingHero" class="py-5 text-center">
+            <div class="container">
+                <p class="section-label">Let's create something beautiful</p>
+                <h1 class="section-title">Book Your Experience</h1>
+                <p class="menu-intro">Fill in the form below and we'll get 
+                back to you within 48 hours to begin planning your 
+                perfect celebration.</p>
+            </div>
+        </section>
+
+        <!-- sUCCESS ALERT (top of form) -->
+        <div id="topSuccessMessage" class="alert alert-success text-center" style="display:none;">
+        <i class="bi bi-check-circle"></i>
+        Successfully booked! We'll be in touch within 48 hours.
+        </div>
+
+        <!-- BOOKING FORM SECTION -->
+        <section id="bookingForm" class="py-5">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-12 col-md-8 col-lg-6">
+
+                        <form id="rosaForm" novalidate>
+
+                            <!-- FULL NAME -->
+                            <div class="mb-4">
+                                <label for="fullName" 
+                                    class="form-label booking-label">
+                                    Full Name
+                                </label>
+                                <input type="text" 
+                                    class="form-control booking-input" 
+                                    id="fullName" 
+                                    placeholder="Your full name">
+                                <div class="booking-error" id="fullNameError">
+                                    Please enter your full name.
+                                </div>
+                            </div>
+
+                            <!-- EMAIL -->
+                            <div class="mb-4">
+                                <label for="emailAddress" 
+                                    class="form-label booking-label">
+                                    Email Address
+                                </label>
+                                <input type="email" 
+                                    class="form-control booking-input" 
+                                    id="emailAddress" 
+                                    placeholder="hello@example.com">
+                                <div class="booking-error" id="emailError">
+                                    Please enter a valid email address.
+                                </div>
+                            </div>
+
+                            <!-- PHONE -->
+                            <div class="mb-4">
+                                <label for="phoneNumber" 
+                                    class="form-label booking-label">
+                                    Phone Number
+                                </label>
+                                <input type="tel" 
+                                    class="form-control booking-input" 
+                                    id="phoneNumber" 
+                                    placeholder="+61 400 000 000">
+                                <div class="booking-error" id="phoneError">
+                                    Please enter your phone number.
+                                </div>
+                            </div>
+
+                            <!-- SERVICE DROPDOWN -->
+                            <div class="mb-4">
+                                <label for="serviceType" 
+                                    class="form-label booking-label">
+                                    Service Required
+                                </label>
+                                <select class="form-select booking-input" 
+                                        id="serviceType">
+                                    <option value="">
+                                        Select a service...
+                                    </option>
+                                    <option value="wedding">
+                                        Wedding Cake
+                                    </option>
+                                    <option value="birthday">
+                                        Birthday Cake
+                                    </option>
+                                    <option value="catering">
+                                        Catering
+                                    </option>
+                                    <option value="pastries">
+                                        Pastries
+                                    </option>
+                                </select>
+                                <div class="booking-error" id="serviceError">
+                                    Please select a service.
+                                </div>
+                            </div>
+
+                            <!-- EVENT DATE -->
+                            <div class="mb-4">
+                                <label for="eventDate" 
+                                    class="form-label booking-label">
+                                    Event Date
+                                </label>
+                                <input type="date" 
+                                    class="form-control booking-input" 
+                                    id="eventDate">
+                                <div class="booking-error" id="dateError">
+                                    Please select a future date.
+                                </div>
+                            </div>
+
+                            <!-- NUMBER OF GUESTS -->
+                            <div class="mb-4">
+                                <label for="guestCount" 
+                                    class="form-label booking-label">
+                                    Number of Guests
+                                </label>
+                                <input type="number" 
+                                    class="form-control booking-input" 
+                                    id="guestCount" 
+                                    min="1" 
+                                    placeholder="Approximate number">
+                                <div class="booking-error" id="guestError">
+                                    Please enter the number of guests.
+                                </div>
+                            </div>
+
+                            <!-- ADDITIONAL DETAILS -->
+                            <div class="mb-4">
+                                <label for="eventDetails" 
+                                    class="form-label booking-label">
+                                    Additional Details & 
+                                    Dietary Restrictions
+                                </label>
+                                <textarea class="form-control booking-input" 
+                                        id="eventDetails" 
+                                        rows="4"
+                                        placeholder="Tell us about your event, any dietary requirements, allergies or special requests..."></textarea>
+                                <div class="char-count" id="charCount">
+                                    0 / 500 characters
+                                </div>
+                            </div>
+
+                            <!-- SUBMIT BUTTON -->
+                            <div class="text-center mt-4">
+                                <button type="submit" 
+                                        class="btn btn-hero px-5">
+                                    Send Your Request
+                                </button>
+                            </div>
+                        </form>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer id="mainFooter">
+        <div class="container">
+            <div class="row gy-4 align-items-center">
+            <!-- COLUMN 1: Explore -->
+            <div class="col-12 col-md-4">
+                <h6 class="footer-heading">Explore</h6>
+                <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="booking.html">Book Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- COLUMN 2: Get in Touch -->
+            <div class="col-12 col-md-4">
+                <h6 class="footer-heading">Get in Touch</h6>
+                <p class="footer-contact">
+                <i class="bi bi-envelope"></i> hello@rosaandco.com<br>
+                <i class="bi bi-telephone"></i> +61 400 000 000<br>
+                <i class="bi bi-geo-alt"></i> Perth, WA
+                </p>
+                <div class="footer-socials">
+                <a href="#"><i class="bi bi-instagram"></i></a>
+                <a href="#"><i class="bi bi-facebook"></i></a>
+                <a href="#"><i class="bi bi-pinterest"></i></a>
+                </div>
+            </div>
+
+            <!-- COLUMN 3: Complete Logo -->
+            <div class="col-12 col-md-4 text-md-end">
+                <a class="navbar-brand" href="index.html">
+                <img src="images/logo_big.svg" alt="Rosa & Co" class="footer-logo">
+                </a>
+            </div>
+
+
+            <!-- COPYRIGHT BAR -->
+            <div class="footer-bottom">
+            <p>&copy; 2026 Rosa & Co. All rights reserved.</p>
+            </div>
+        </div>
+        </footer>
+
+
+        <!-- Bootstrap 5.3 JS -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+        <!-- Your custom JS -->
+        <script src="js/main.js"></script>
+
+    </body>
+    </html>

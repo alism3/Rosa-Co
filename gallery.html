@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Rosa & Co. | Gallery</title>
+
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR  -->
+    <nav class="navbar navbar-expand-lg" id="mainNavbar">
+    <div class="container">
+        <!-- LOGO AREA -->
+        <a class="navbar-brand" href="index.html">
+        <img src="images/logo.svg" alt="Rosa & Co" height="55">
+        </a>
+        <!-- HAMBURGER BUTTON (mobile) -->
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <!-- NAV LINKS -->
+        <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+            <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="booking.html">Book Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        </div>
+    </div>
+    </nav>
+
+    <!-- PAGE CONTENT -->
+
+    <!-- GALLERY HERO STRIP -->
+    <section id="galleryHero" class="py-5 text-center">
+        <div class="container">
+            <p class="section-label">Our Portfolio</p>
+            <h1 class="section-title">A Taste of Our Work</h1>
+            <p class="menu-intro">Every creation tells a story. 
+            Browse our gallery and imagine what we could craft 
+            just for you.</p>
+        </div>
+    </section>
+
+    <!-- GALLERY GRID -->
+    <section id="galleryGrid" class="py-4">
+        <div class="container">
+            <div class="masonry-grid">
+
+                <div class="masonry-item">
+                    <img src="images/antipasti.jpg" 
+                        alt="Rosa and Co creation 1"
+                        class="gallery-img"
+                        data-index="0">
+                </div>
+
+                <div class="masonry-item">
+                    <img src="images/appetizer.jpg" 
+                        alt="Rosa and Co creation 2"
+                        class="gallery-img"
+                        data-index="1">
+                </div>
+
+                <div class="masonry-item">
+                    <img src="images/birthday.jpg" 
+                        alt="Rosa and Co creation 3"
+                        class="gallery-img"
+                        data-index="2">
+                </div>
+
+                <div class="masonry-item">
+                    <img src="images/bruschetta.jpg" 
+                        alt="Rosa and Co creation 4"
+                        class="gallery-img"
+                        data-index="3">
+                </div>
+
+                <div class="masonry-item">
+                    <img src="images/Cake.jpg" 
+                        alt="Rosa and Co creation 5"
+                        class="gallery-img"
+                        data-index="4">
+                </div>
+
+                <div class="masonry-item">
+                    <img src="images/hero_cake.jpg" 
+                        alt="Rosa and Co creation 6"
+                        class="gallery-img"
+                        data-index="5">
+                </div>
+
+                <div class="masonry-item">
+                    <img src="images/lemon.jpg" 
+                        alt="Rosa and Co creation 7"
+                        class="gallery-img"
+                        data-index="6">
+                </div>
+
+                <div class="masonry-item">
+                    <img src="images/muffins.jpg" 
+                        alt="Rosa and Co creation 8"
+                        class="gallery-img"
+                        data-index="7">
+                </div>
+
+                <div class="masonry-item">
+                    <img src="images/velvet.jpg" 
+                        alt="Rosa and Co creation 9"
+                        class="gallery-img"
+                        data-index="8">
+                </div>
+
+                <div class="masonry-item">
+                    <img src="images/wedding.jpg" 
+                        alt="Rosa and Co creation 10"
+                        class="gallery-img"
+                        data-index="9">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIGHTBOX MODAL -->
+    <div id="lightbox" class="lightbox-overlay">
+        <button class="lightbox-close" id="lightboxClose">
+            <i class="bi bi-x-lg"></i>
+        </button>
+        <button class="lightbox-prev" id="lightboxPrev">
+            <i class="bi bi-chevron-left"></i>
+        </button>
+        <button class="lightbox-next" id="lightboxNext">
+            <i class="bi bi-chevron-right"></i>
+        </button>
+        <div class="lightbox-content">
+            <img src="" alt="Gallery image" id="lightboxImg">
+        </div>
+    </div>     
+
+    <!-- FOOTER -->
+    <footer id="mainFooter">
+    <div class="container">
+        <div class="row gy-4 align-items-center">
+        <!-- COLUMN 1: Explore -->
+        <div class="col-12 col-md-4">
+            <h6 class="footer-heading">Explore</h6>
+            <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="booking.html">Book Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- COLUMN 2: Get in Touch -->
+        <div class="col-12 col-md-4">
+            <h6 class="footer-heading">Get in Touch</h6>
+            <p class="footer-contact">
+            <i class="bi bi-envelope"></i> hello@rosaandco.com<br>
+            <i class="bi bi-telephone"></i> +61 400 000 000<br>
+            <i class="bi bi-geo-alt"></i> Perth, WA
+            </p>
+            <div class="footer-socials">
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-pinterest"></i></a>
+            </div>
+        </div>
+
+        <!-- COLUMN 3: Complete Logo -->
+        <div class="col-12 col-md-4 text-md-end">
+            <a class="navbar-brand" href="index.html">
+            <img src="images/logo_big.svg" alt="Rosa & Co" class="footer-logo">
+            </a>
+        </div>
+
+
+        <!-- COPYRIGHT BAR -->
+        <div class="footer-bottom">
+        <p>&copy; 2026 Rosa & Co. All rights reserved.</p>
+        </div>
+    </div>
+    </footer>
+
+
+    <!-- Bootstrap 5.3 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Your custom JS -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>
